@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="石禾言（西姆松 Simson）的个人花园。北大食堂推荐、蒙德里安构图研究、数学动画、辩论计时器，以及计算机与哲学的课程笔记。">
+  <title>石禾言 · Heyan Shi — Simson’s Garden</title>
+  <link rel="icon" type="image/png" href="./assets/7cat.png">
+  <link rel="preload" as="font" type="font/ttf" href="./assets/ma-shan-zheng.ttf" crossorigin>
+  <link rel="stylesheet" href="./style.css">
+  <script src="./main.js" defer></script>
+</head>
+<body id="top">
+  <header class="mast wrap">
+    <a href="#top" class="brand" lang="en"><img src="./assets/7cat.png" width="54" height="54" alt="">Simson’s Garden</a>
+    <nav aria-label="站内导航" data-en-label="Sections">
+      <a href="#work" data-en="Projects">作品</a>
+      <a href="#notes" data-en="Notes">笔记</a>
+      <a href="#about" data-en="About">关于</a>
+    </nav>
+    <div class="controls" hidden>
+      <button class="language" type="button" lang="en" aria-label="Switch to English">EN</button>
+      <button class="theme" type="button" aria-label="夜间模式">
+        <svg aria-hidden="true" class="moon" viewBox="0 0 24 24"><path d="M21 14a9.4 9.4 0 0 1-11-11 9.2 9.2 0 1 0 11 11Z"/></svg>
+        <svg aria-hidden="true" class="sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4.7"/><path d="M12 1v3m0 16v3M1 12h3m16 0h3M4 4l2 2m12 12 2 2M4 20l2-2M18 6l2-2"/></svg>
+      </button>
+    </div>
+  </header>
+  <main>
+    <section class="hero" aria-labelledby="name">
+      <div class="intro">
+        <p class="hello" data-en="Hello, I’m">你好，我是</p>
+        <h1 id="name"><span class="signature" lang="zh-CN">石禾言</span><span class="seal" aria-hidden="true" lang="zh-CN">汪淼</span></h1>
+        <p class="latin" lang="en">Heyan Shi</p>
+        <p class="bio" data-en="I study computer science at Peking University. I write code, make math animations, and read philosophy.">我在北大学计算机，也读一点哲学。<br>课余写小工具，做数学动画。</p>
+        <div class="actions">
+          <a class="primary" href="#work"><span data-en="My projects">翻看作品</span><span aria-hidden="true">↓</span></a>
+          <a class="out" href="https://github.com/WangMiao-577">GitHub <span aria-hidden="true">↗</span></a>
+        </div>
+      </div>
+      <figure aria-label="夏目友人帐画册" data-en-label="Natsume’s Book of Friends artwork">
+        <div class="art">
+          <img src="./assets/main7.jpg" class="print autumn" fetchpriority="high" alt="红枫下，夏目贵志回过头，猫咪老师趴在桥栏上。" data-en-alt="Natsume looks back under red maples. Nyanko-sensei rests on the bridge railing.">
+          <img src="./assets/season6.jpg" class="print summer" alt="夏日的林荫路上，朋友们向夏目挥手。" data-en-alt="Friends wave to Natsume along a tree-lined summer road." hidden>
+          <img src="./assets/sunset.jpg" class="print dusk" alt="黄昏的石阶上，猫咪老师趴在夏目肩头。" data-en-alt="Nyanko-sensei rides on Natsume’s shoulder on the stone steps at dusk." hidden>
+        </div>
+        <figcaption>
+          <span class="caption" aria-live="polite">
+            <a href="https://www.natsume-anime.jp/introduction/series7" data-en="Natsume’s Book of Friends VII">夏目友人帐 · 漆</a>
+            <a href="https://www.natsume-anime.jp/introduction/series6" data-en="Natsume’s Book of Friends VI" hidden>夏目友人帐 · 陆</a>
+            <a href="https://anime-natsume2021.com/news/?id=55320" data-en="The Stone Waker and the Strange Visitor" hidden>石起和可疑来访者</a>
+          </span>
+          <span class="pager" hidden>
+            <button type="button" aria-label="上一幅" data-en-label="Previous illustration">←</button>
+            <span class="counter" aria-hidden="true">01<em> / </em>03</span>
+            <button type="button" aria-label="下一幅" data-en-label="Next illustration">→</button>
+          </span>
+        </figcaption>
+      </figure>
+    </section>
+
+    <section class="chapter wrap" id="work" aria-labelledby="work-title">
+      <div class="chapter-head">
+        <h2 id="work-title" data-en="Selected projects">作品选</h2>
+        <a class="out" href="https://github.com/WangMiao-577?tab=repositories"><span data-en="All repositories">全部仓库</span> ↗</a>
+      </div>
+      <div class="works">
+        <article>
+          <div class="meta"><i>01</i> Python · PyQt5</div>
+          <h3><a href="https://github.com/WangMiao-577/pku_food_recommender" data-en="What’s for lunch at PKU?">今天吃什么？</a></h3>
+          <p data-en="Two classmates and I built a dining guide for Peking University. Give it a budget and a few preferences, then find the recommended dish on the campus map.">和两位同学一起做的北大食堂推荐工具。填上预算和口味，选一道想吃的菜，再顺着校园地图找过去。</p>
+          <div class="links"><a href="https://wangmiao-577.github.io/website-pku-food-app/" data-en="Explore the app">项目主页</a><a href="https://github.com/WangMiao-577/pku_food_recommender/releases/tag/Norm" data-en="Download">下载</a><a href="https://github.com/WangMiao-577/pku_food_recommender" data-en="Source">源码</a></div>
+        </article>
+        <article>
+          <div class="meta"><i>02</i> Python · <span data-en="Art history">西方美术史</span></div>
+          <h3><a href="https://github.com/WangMiao-577/The-investigation-of-Piet_Mondriaan" data-en="Can code paint a Mondrian?">用代码画蒙德里安</a></h3>
+          <p data-en="For an art history paper, I measured the lines and color blocks in Mondrian’s work, generated new compositions, and used a survey to ask where the rules fell short.">横线、竖线和三原色，够画出一幅蒙德里安吗？我在课程论文里用 Python 分析构图、生成画作，再用问卷看看规则遗漏了什么。</p>
+          <div class="links"><a href="https://github.com/WangMiao-577/The-investigation-of-Piet_Mondriaan" data-en="Code and compositions">代码与构图实验</a></div>
+        </article>
+        <article>
+          <div class="meta"><i>03</i> Python · Manim</div>
+          <h3><a href="https://github.com/WangMiao-577/Video-gaokao-19-3-" data-en="Problem 19, frame by frame">把高考数学第 19 题拆成分镜</a></h3>
+          <p data-en="I broke a problem from the 2025 Gaokao into short scenes, revealing the conditions, graphs, and reasoning one step at a time.">用 Manim 把 2025 年高考数学题拆成一段段动画。先读题，再让条件、图像和推导一步步出现在屏幕上。</p>
+          <div class="links"><a href="https://github.com/WangMiao-577/Video-gaokao-19-3-/blob/main/gaokao19.py" data-en="Scene script">分镜脚本</a><a href="https://github.com/WangMiao-577/Video-gaokao-19-3-" data-en="Repository">项目仓库</a></div>
+        </article>
+        <article>
+          <div class="meta"><i>04</i> JavaScript · <span data-en="Debate">辩论</span></div>
+          <h3><a href="https://wangmiao-577.github.io/Debate-Site/" data-en="A timer for the debate floor">辩论计时器</a></h3>
+          <p data-en="Set the motion and teams, adjust the speaking order and time limits, and let the browser handle countdowns and warning bells.">填好辩题和双方队名，就能按赛制安排发言顺序和时长。计时、切换环节和响铃提醒都在浏览器里完成。</p>
+          <div class="links"><a href="https://wangmiao-577.github.io/Debate-Site/" data-en="Try the timer">在线使用</a><a href="https://github.com/WangMiao-577/Debate-Site" data-en="Source">源码</a></div>
+        </article>
+      </div>
+    </section>
+
+    <section class="chapter wrap" id="notes" aria-labelledby="notes-title">
+      <div class="chapter-head">
+        <h2 id="notes-title" data-en="Study notes">课堂笔记</h2>
+        <button type="button" class="cat" aria-label="让猫咪老师挑一份笔记" data-en-label="Let Nyanko-sensei pick a notebook" hidden>
+          <img src="./assets/rest.png" alt="" width="118">
+          <span data-en="Pick a note">随手翻一篇</span>
+        </button>
+      </div>
+      <div class="shelf">
+        <div><h3 data-en="Computer science &amp; math">计算机与数学</h3><ul>
+          <li><a class="course" href="https://github.com/WangMiao-577/PKU-Introduction-to-Computer-Systems-2026" data-en="Computer systems">计算机系统导论</a><a class="pdf" href="https://github.com/WangMiao-577/PKU-Introduction-to-Computer-Systems-2026/blob/main/Notes/ICS.pdf" aria-label="计算机系统导论 PDF" data-en-label="Computer systems PDF">PDF ↗</a></li>
+          <li><a class="course" href="https://github.com/WangMiao-577/PKU-Machine-Learning-2026" data-en="Machine learning">机器学习</a><a class="pdf" href="https://github.com/WangMiao-577/PKU-Machine-Learning-2026/blob/main/Notes/Machine%20learning.pdf" aria-label="机器学习 PDF" data-en-label="Machine learning PDF">PDF ↗</a></li>
+          <li><a class="course" href="https://github.com/WangMiao-577/PKU-Computer-Vision-2026" data-en="Computer vision">计算机视觉</a><a class="pdf" href="https://github.com/WangMiao-577/PKU-Computer-Vision-2026/blob/main/Notes/CV%20note.pdf" aria-label="计算机视觉 PDF" data-en-label="Computer vision PDF">PDF ↗</a></li>
+          <li><a class="course" href="https://github.com/WangMiao-577/PKU-Visual-Computing-Lab-2026" data-en="Visual computing">视觉计算</a><a class="pdf" href="https://github.com/WangMiao-577/PKU-Visual-Computing-Lab-2026/blob/main/Notes/VCL%20note.pdf" aria-label="视觉计算 PDF" data-en-label="Visual computing PDF">PDF ↗</a></li>
+          <li><a class="course" href="https://github.com/WangMiao-577/PKU-Embodied-Intelligence-2026" data-en="Embodied intelligence and general agents">具身智能与通用智能体</a><a class="pdf" href="https://github.com/WangMiao-577/PKU-Embodied-Intelligence-2026/blob/main/Notes/Embodied%20Intelligence.pdf" aria-label="具身智能与通用智能体 PDF" data-en-label="Embodied intelligence and general agents PDF">PDF ↗</a></li>
+          <li><a class="course" href="https://github.com/WangMiao-577/PKU-Gaussian-Distribution-Notes" data-en="Multivariate Gaussian distributions">多元高斯分布</a><a class="pdf" href="https://github.com/WangMiao-577/PKU-Gaussian-Distribution-Notes/blob/main/Notes/Gaussian.pdf" aria-label="多元高斯分布 PDF" data-en-label="Multivariate Gaussian distributions PDF">PDF ↗</a></li>
+        </ul></div>
+        <div><h3 data-en="Philosophy &amp; ethics">哲学与伦理</h3><ul>
+          <li><a class="course" href="https://github.com/WangMiao-577/PKU-Chinese-Philosophy-2026" data-en="Chinese philosophy I">中国哲学（上）</a><a class="pdf" href="https://github.com/WangMiao-577/PKU-Chinese-Philosophy-2026/blob/main/Notes/Chinese%20Philosophy.pdf" aria-label="中国哲学（上） PDF" data-en-label="Chinese philosophy I PDF">PDF ↗</a></li>
+          <li><a class="course" href="https://github.com/WangMiao-577/PKU-Western-Philosophy-2026" data-en="Western philosophy II">西方哲学（下）</a><a class="pdf" href="https://github.com/WangMiao-577/PKU-Western-Philosophy-2026/blob/main/Notes/Western%20Philosophy.pdf" aria-label="西方哲学（下） PDF" data-en-label="Western philosophy II PDF">PDF ↗</a></li>
+          <li><a class="course" href="https://github.com/WangMiao-577/PKU-Environmental-Ethics-2026" data-en="Environmental ethics">环境伦理学</a><a class="pdf" href="https://github.com/WangMiao-577/PKU-Environmental-Ethics-2026/blob/main/Notes/Environment%20Ethic.pdf" aria-label="环境伦理学 PDF" data-en-label="Environmental ethics PDF">PDF ↗</a></li>
+        </ul></div>
+      </div>
+    </section>
+
+    <section class="chapter wrap about" id="about" aria-labelledby="about-title">
+      <h2 id="about-title" data-en="About me">关于我</h2>
+      <div>
+        <p data-en="On GitHub I’m WangMiao-577. On Bilibili I go by 西姆松Simson. When I started learning to code, I wanted to leave a few useful things for the next person.">在 GitHub 上，我叫汪淼577，在 B 站叫西姆松Simson。刚开始学编程时，我就想给后来的人留下一点经验，或者一点乐子。</p>
+        <p data-en="That’s how a dining guide, math animations, and philosophy notes all ended up in the same garden.">后来，我把食堂地图、数学动画和哲学课上的疑问，都放进了这座小花园。</p>
+        <a class="out" href="https://github.com/WangMiao-577">@WangMiao-577 ↗</a>
+      </div>
+      <img class="paw" src="./assets/paw.webp" alt="" loading="lazy">
+    </section>
+  </main>
+  <footer class="wrap">
+    <p><span data-en="Artwork">原画</span> · <a href="https://www.natsume-anime.jp/">夏目友人帳</a>　© 緑川ゆき・白泉社／「夏目友人帳」製作委員会</p>
+    <a class="out" href="#top"><span data-en="Back to top">回到页首</span> ↑</a>
+  </footer>
+</body>
+</html>
